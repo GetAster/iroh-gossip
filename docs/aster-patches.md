@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.103.0` (`e135cf36`) |
 | Integration branch | `upgrade/iroh-gossip-v0.103.0` |
-| Tag | `aster-iroh-gossip-v0.103.1001` (`aster-iroh-gossip-v0.102.1001-p1` is the previous pin) |
-| Pinned commit | `a7a8c52b681d995402b5a1d39d5d29c16df2f0e2` |
+| Tag | `aster-iroh-gossip-v0.103.1001-p2` (`aster-iroh-gossip-v0.103.1001-p1` is the previous pin) |
+| Pinned commit | `2087a45926c1ed4642581a7b428b2626743de499` |
 | Crate version | 0.103.1001 (workspace spec `iroh-gossip = "0.103.1001"`) |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-gossip.git` |
 
@@ -143,7 +143,11 @@ Before the current branch model, fork `main` mirrored upstream `main` and was re
 
 ## History
 
-### 0.103.1001: upstream v0.103.0 (2026-11-24), current
+### 0.103.1001-p2: re-pin onto iroh 1.5.1003 (2026-12-03), current
+
+- **p2** (`2087a459`): re-pin only, to iroh `cedd2e0f` (1.5.1003) and noq `1c5f80cf` (1.5.1002) — the 2026-12-03 ring-removal wave (defaults on aws-lc-rs). No source change; suite green on the re-pinned stack.
+
+### 0.103.1001: upstream v0.103.0 (2026-11-24)
 
 | Upstream base | Tag | Pinned commit | Branch |
 |---|---|---|---|
