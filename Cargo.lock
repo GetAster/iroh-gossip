@@ -1143,10 +1143,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ff2abc00be7fca6ebc474524697ae276ad847ad0a6b3faa4bcb027e9a4614ad0"
 dependencies = [
  "cfg-if",
- "js-sys",
  "libc",
  "wasi",
- "wasm-bindgen",
 ]
 
 [[package]]
@@ -1515,8 +1513,8 @@ checksum = "791930b43c0d5973160d90a8f3894509f2b273430f5c5c73b668636d0287c5c0"
 
 [[package]]
 name = "iroh"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "axum",
  "backon",
@@ -1565,8 +1563,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-base"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "curve25519-dalek",
  "data-encoding",
@@ -1584,8 +1582,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-dns"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "arc-swap",
  "cfg_aliases",
@@ -1677,8 +1675,8 @@ dependencies = [
 
 [[package]]
 name = "iroh-relay"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=354306a447c2c9ffef3928f447ec84790a2ad6d0#354306a447c2c9ffef3928f447ec84790a2ad6d0"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/iroh.git?rev=5cef492d14fc79f52451ea0018f0e28f36ad69c5#5cef492d14fc79f52451ea0018f0e28f36ad69c5"
 dependencies = [
  "blake3",
  "bytes",
@@ -2198,8 +2196,8 @@ dependencies = [
 
 [[package]]
 name = "noq"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "bytes",
  "cfg_aliases",
@@ -2219,8 +2217,8 @@ dependencies = [
 
 [[package]]
 name = "noq-proto"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "aes-gcm",
  "aws-lc-rs",
@@ -2232,7 +2230,6 @@ dependencies = [
  "lru-slab",
  "rand",
  "rand_pcg",
- "ring",
  "rustc-hash",
  "rustls",
  "rustls-pki-types",
@@ -2246,8 +2243,8 @@ dependencies = [
 
 [[package]]
 name = "noq-udp"
-version = "1.6.1001"
-source = "git+https://forge.emrul.dev/Aster/noq.git?rev=1f3a09c4aa4c5624829115726089776e73760d0a#1f3a09c4aa4c5624829115726089776e73760d0a"
+version = "1.6.1002"
+source = "git+https://forge.emrul.dev/Aster/noq.git?rev=ce683fc179f59a89103df4ff74fc383ca7f55a23#ce683fc179f59a89103df4ff74fc383ca7f55a23"
 dependencies = [
  "cfg_aliases",
  "libc",
@@ -2692,7 +2689,6 @@ checksum = "8774e05a7d0de114588e6a28fe7e71694b82614ed569d86d8b389dfbc98b8ad8"
 dependencies = [
  "aws-lc-rs",
  "pem",
- "ring",
  "rustls-pki-types",
  "time",
  "x509-parser",
@@ -3563,7 +3559,6 @@ dependencies = [
  "pem",
  "rcgen",
  "reqwest",
- "ring",
  "rustls",
  "rustls-webpki",
  "serde",
@@ -3621,7 +3616,6 @@ dependencies = [
  "http",
  "httparse",
  "rand",
- "ring",
  "rustls-pki-types",
  "sha1_smol",
  "simdutf8",
@@ -4392,7 +4386,6 @@ dependencies = [
  "lazy_static",
  "nom",
  "oid-registry",
- "ring",
  "rusticata-macros",
  "thiserror 2.0.21",
  "time",
