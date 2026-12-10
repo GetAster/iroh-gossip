@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.103.0` (`e135cf36`) |
 | Integration branch | `upgrade/iroh-gossip-v0.103.0` |
-| Tag | `aster-iroh-gossip-v0.103.1001-p6` (previous pin `aster-iroh-gossip-v0.103.1001-p5`) |
-| Pinned commit | `6888eb3e7b97e5e7d8a7ecddcc6eaaffa676e083` |
+| Tag | `aster-iroh-gossip-v0.103.1001-p7` (previous pin `aster-iroh-gossip-v0.103.1001-p6`) |
+| Pinned commit | `769cc3379dc054c9e9dbc5524ad2519c08418c0c` |
 | Crate version | 0.103.1001 (workspace spec `iroh-gossip = "0.103.1001"`) |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-gossip.git` |
 
@@ -34,12 +34,14 @@ The fork's own `[patch.crates-io]` (row 17) pins iroh `b010df8a65` (1.5.1001) an
 
 **Re-pin 2026-12-03 (`aster-iroh-gossip-v0.103.1001-p5`, `61ad7b18`), supersedes the pin above:** the fork's `[patch.crates-io]` and lock name iroh `cedd2e0f` (Aster iroh 1.5.1003, tag `aster-iroh-v1.5.1003`) and noq `1c5f80cf` (Aster noq 1.5.1002, tag `aster-noq-v1.5.1002`) — the ring-removal wave (defaults on aws-lc-rs). No version change; no source change. `fork_compat` green on it (no crates.io iroh or noq copies in the lock).
 
-**Current re-pin (2026-12-05).** The branch updates the patch block and lock for Iroh and Noq. It uses Iroh 1.6.1001 (`354306a447`) and Noq 1.6.1001 (`1f3a09c4a`). The crate version and published source are unchanged. The locked all-features suite passed on macOS 15.5.
+**Re-pin 2026-12-05 (`aster-iroh-gossip-v0.103.1001-p6`, `6888eb3e7b`), supersedes the pin above:** the patch block and lock name Iroh 1.6.1001 (`354306a447`) and Noq 1.6.1001 (`1f3a09c4a`). The crate version and published source are unchanged. The locked all-features suite passed on macOS 15.5.
+
+**Current re-pin (2026-12-10).** The branch updates the patch block and lock for the post-quantum key-exchange wave. It uses Iroh 1.6.1002 (`5cef492d14`) and Noq 1.6.1002 (`ce683fc17`). The crate version and published source are unchanged. The dev-dependency on iroh moves from the `tls-ring` feature to `tls-aws-lc-rs`, because Iroh 1.6.1002 refuses to bind on a ring-only build (`BindError::PostQuantumUnavailable`).
 
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
 ```toml
-iroh-gossip = { git = "https://forge.emrul.dev/Aster/iroh-gossip.git", rev = "6888eb3e7b97e5e7d8a7ecddcc6eaaffa676e083" }
+iroh-gossip = { git = "https://forge.emrul.dev/Aster/iroh-gossip.git", rev = "769cc3379dc054c9e9dbc5524ad2519c08418c0c" }
 ```
 
 ## Patches
@@ -147,7 +149,11 @@ Before the current branch model, fork `main` mirrored upstream `main` and was re
 
 ## History
 
-### 0.103.1001-p6 (2026-12-05), current
+### 0.103.1001-p7 (2026-12-10), current
+
+Re-pin `769cc3379d` to Iroh 1.6.1002 and Noq 1.6.1002, the post-quantum key-exchange wave. The patch block and lock changed, and the dev-dependency iroh feature moved from `tls-ring` to `tls-aws-lc-rs` (a ring-only build now fails to bind). No library source change.
+
+### 0.103.1001-p6 (2026-12-05)
 
 Re-pin `6888eb3e7b` to the Iroh and Noq 1.6 wave. Only the standalone patch block and lock changed.
 
