@@ -181,9 +181,9 @@ allowed_external_types = [
 
 # Pin to Aster 1.0 forks. The fork main branches mirror upstream main.
 [patch.crates-io]
-iroh = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "a07353c1182c8ef86174f69788ea2d5fe8711054" }
-iroh-base = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "a07353c1182c8ef86174f69788ea2d5fe8711054" }
-iroh-relay = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "a07353c1182c8ef86174f69788ea2d5fe8711054" }
-noq = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "048b53eef1725ed7d415db8a77870fed94eeea01" }
-noq-udp = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "048b53eef1725ed7d415db8a77870fed94eeea01" }
-noq-proto = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "048b53eef1725ed7d415db8a77870fed94eeea01" }
+iroh = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "74f41d088a07ede8b352c0581ef85487c5ae933e" }
+iroh-base = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "74f41d088a07ede8b352c0581ef85487c5ae933e" }
+iroh-relay = { git = "https://forge.emrul.dev/Aster/iroh.git", rev = "74f41d088a07ede8b352c0581ef85487c5ae933e" }
+noq = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "7f499557a8e2f5f44e306e888bb2b850c1e023d5" }
+noq-udp = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "7f499557a8e2f5f44e306e888bb2b850c1e023d5" }
+noq-proto = { git = "https://forge.emrul.dev/Aster/noq.git", rev = "7f499557a8e2f5f44e306e888bb2b850c1e023d5" }
