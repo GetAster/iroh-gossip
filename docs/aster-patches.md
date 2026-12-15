@@ -23,8 +23,8 @@ Historical and current tag schemes in this repository:
 |---|---|
 | Upstream base | `v0.103.0` (`e135cf36`) |
 | Integration branch | `upgrade/iroh-gossip-v0.103.0` |
-| Tag | `aster-iroh-gossip-v0.103.1001-p9` (previous pin `aster-iroh-gossip-v0.103.1001-p8`) |
-| Pinned commit | `6852c928126a0ac1d27dfa671f27742171d2c724` |
+| Tag | `aster-iroh-gossip-v0.103.1001-p10` (previous pin `aster-iroh-gossip-v0.103.1001-p9`) |
+| Pinned commit | `c201a20ff3332eaf35f08f7cdef029c8c89fed1a` |
 | Crate version | 0.103.1001 (workspace spec `iroh-gossip = "0.103.1001"`) |
 | Source repository | `https://forge.emrul.dev/Aster/iroh-gossip.git` |
 
@@ -40,12 +40,14 @@ The fork's own `[patch.crates-io]` (row 17) pins iroh `b010df8a65` (1.5.1001) an
 
 **Re-pin 2026-12-14 (`aster-iroh-gossip-v0.103.1001-p8`, `d96c16db31`), supersedes the pin above:** the branch updates the patch block and lock for the iroh 1.7 wave. It uses Iroh 1.7.1001 (`a07353c118`) and Noq 1.7.1001 (`048b53eef1`) and iroh-util `9a318b9397` (`-p10`). The crate version and published source are unchanged. The suite passed (283 passed, 0 failed).
 
-**Current re-pin (2026-12-14, `aster-iroh-gossip-v0.103.1001-p9`, `6852c92812`).** The branch updates the patch block and lock for the Noq 1.7.1002 release. It uses Iroh 1.7.1001-p1 (`74f41d088a`) and Noq 1.7.1002 (`7f499557a`), and iroh-util 0e701b4f71 (`-p11`). The crate version and published source are unchanged. The suite passed (`cargo test --locked --all-features`: 283 passed, 0 failed).
+**Re-pin 2026-12-14 (`aster-iroh-gossip-v0.103.1001-p9`, `6852c92812`), supersedes the pin above:** the branch updates the patch block and lock for the Noq 1.7.1002 release. It uses Iroh 1.7.1001-p1 (`74f41d088a`) and Noq 1.7.1002 (`7f499557a`), and iroh-util 0e701b4f71 (`-p11`). The crate version and published source are unchanged. The suite passed (`cargo test --locked --all-features`: 283 passed, 0 failed).
+
+**Current re-pin (2026-12-15, `aster-iroh-gossip-v0.103.1001-p10`, `c201a20ff3`).** The branch updates the patch block and lock for the Noq 1.7.1003 release. It uses Iroh 1.7.1001-p2 (`e0ee9db02f`) and Noq 1.7.1003 (`71a6469cd`). The crate version and published source are unchanged. The suite passed (`cargo test --locked --all-features`: `cargo test --locked --all-features`: 283 passed, 0 failed, 2 ignored).
 
 Bootstrap pin line for source-tree builds (consumers install a versioned Aster SDK release instead and must not copy this):
 
 ```toml
-iroh-gossip = { git = "https://forge.emrul.dev/Aster/iroh-gossip.git", rev = "6852c928126a0ac1d27dfa671f27742171d2c724" }
+iroh-gossip = { git = "https://forge.emrul.dev/Aster/iroh-gossip.git", rev = "c201a20ff3332eaf35f08f7cdef029c8c89fed1a" }
 ```
 
 ## Patches
@@ -153,7 +155,11 @@ Before the current branch model, fork `main` mirrored upstream `main` and was re
 
 ## History
 
-### 0.103.1001-p9 (2026-12-14), current
+### 0.103.1001-p10 (2026-12-15), current
+
+Re-pin `c201a20ff3` to Iroh 1.7.1001-p2 (`e0ee9db02f`) and Noq 1.7.1003 (`71a6469cd`), which carries two BBRv3 fixes (the application-limited marker is renewed after an ACK; the model updates once per complete ACK sample). Only the standalone patch block and lock changed. The suite passed (`cargo test --locked --all-features`: 283 passed, 0 failed, 2 ignored).
+
+### 0.103.1001-p9 (2026-12-14)
 
 Re-pin `6852c92812` to Iroh 1.7.1001-p1 (`74f41d088a`) and Noq 1.7.1002 (`7f499557a`), and iroh-util 0e701b4f71 (`-p11`), whose Retry integrity tag no longer needs RustCrypto `aes-gcm`. Only the standalone patch block and lock changed. The suite passed (283 passed, 0 failed).
 
